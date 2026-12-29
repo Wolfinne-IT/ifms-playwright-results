@@ -1,0 +1,5 @@
+{
+  "source": "ifms-addons push to main (rebuild)",
+  "triggerUrl": "https://github.com/Wolfinne-IT/ifms-addons/commit/aeaa50297f3d689b3c4d3cea6f383b7c3a1859e0",
+  "runUrl": "https://github.com/Wolfinne-IT/ifms-addons/actions/runs/52477302822"
+}
